@@ -1,0 +1,546 @@
+2026-05-16 01:07:51,604 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio hotkey=<ctrl>+<shift>+r sr=16000 тишина=2.0s
+2026-05-16 01:07:51,604 [INFO] loopback_client: Режим теста: захваченный WAV сохраняется в D:\CursorProjects\ai_tts_translator\loopback_client\audo_files
+2026-05-16 01:07:51,612 [INFO] loopback_client: Готов к работе (комбинация <ctrl>+<shift>+r активна даже без фокуса)
+2026-05-16 01:07:51,651 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 01:08:30,693 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 01:08:30,693 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 01:08:30,694 [ERROR] loopback_client: Ошибка записи loopback/VAD
+Traceback (most recent call last):
+  File "D:\CursorProjects\ai_tts_translator\loopback_client\main.py", line 170, in _run_jobs
+    wav_bytes = record_utterance_to_wav_bytes(
+  File "D:\CursorProjects\ai_tts_translator\loopback_client\audio_capture.py", line 184, in record_utterance_to_wav_bytes
+    dev_idx = detect_loopback_device_index(loopback_device)
+  File "D:\CursorProjects\ai_tts_translator\loopback_client\audio_capture.py", line 89, in detect_loopback_device_index
+    raise RuntimeError(
+RuntimeError: Не найден подходящий WASAPI loopback. Доступные входы:
+  [0] 'Microsoft Sound Mapper - Input' (MME) in=2
+  [1] 'Микрофон (2- Vault )' (MME) in=1
+  [2] 'Стерео микшер (Realtek(R) Audio' (MME) in=2
+  [3] 'Voicemeeter Out A3 (VB-Audio Vo' (MME) in=8
+  [4] 'Voicemeeter Out B3 (VB-Audio Vo' (MME) in=8
+  [5] 'Voicemeeter Out A1 (VB-Audio Vo' (MME) in=8
+  [6] 'Voicemeeter Out A4 (VB-Audio Vo' (MME) in=8
+  [7] 'Voicemeeter Out A2 (VB-Audio Vo' (MME) in=8
+  [8] 'Voicemeeter Out B2 (VB-Audio Vo' (MME) in=8
+  [9] 'Voicemeeter Out A5 (VB-Audio Vo' (MME) in=8
+  [10] 'Voicemeeter Out B1 (VB-Audio Vo' (MME) in=8
+  [24] 'Первичный драйвер записи звука' (Windows DirectSound) in=2
+  [25] 'Микрофон (2- Vault )' (Windows DirectSound) in=1
+  [26] 'Стерео микшер (Realtek(R) Audio)' (Windows DirectSound) in=2
+  [27] 'Voicemeeter Out A3 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [28] 'Voicemeeter Out B3 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [29] 'Voicemeeter Out A1 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [30] 'Voicemeeter Out A4 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [31] 'Voicemeeter Out A2 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [32] 'Voicemeeter Out B2 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [33] 'Voicemeeter Out A5 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [34] 'Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)' (Windows DirectSound) in=8
+  [60] 'Стерео микшер (Realtek(R) Audio)' (Windows WASAPI) in=2
+  [61] 'Voicemeeter Out A3 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [62] 'Voicemeeter Out B3 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [63] 'Voicemeeter Out A1 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [64] 'Voicemeeter Out A4 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [65] 'Voicemeeter Out A2 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [66] 'Микрофон (2- Vault )' (Windows WASAPI) in=1
+  [67] 'Voicemeeter Out B2 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [68] 'Voicemeeter Out A5 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [69] 'Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)' (Windows WASAPI) in=2
+  [70] 'Микрофон (Realtek HD Audio Mic input)' (Windows WDM-KS) in=2
+  [71] 'Лин. вход (Realtek HD Audio Line input)' (Windows WDM-KS) in=2
+  [72] 'Стерео микшер (Realtek HD Audio Stereo input)' (Windows WDM-KS) in=2
+  [76] 'Микрофон (SONICSTUDIOVAD Wave Speaker)' (Windows WDM-KS) in=2
+  [78] 'Input (Voicemeeter Point 3)' (Windows WDM-KS) in=8
+  [80] 'Input (Voicemeeter Point 6)' (Windows WDM-KS) in=8
+  [81] 'Voicemeeter Out 1 (Voicemeeter Point 1)' (Windows WDM-KS) in=8
+  [82] 'Voicemeeter Out 4 (Voicemeeter Point 4)' (Windows WDM-KS) in=8
+…
+Включите «Stereo Mix» в панели звука или задайте LOOPBACK_DEVICE в config.yaml. На части систем loopback виден как «... [Loopback]» в списке устройств.
+2026-05-16 01:15:18,285 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio hotkey=<shift>+e sr=16000 тишина=2.0s; AUDIO: захват dev=60 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 01:15:18,285 [INFO] loopback_client: Режим теста: захваченный WAV сохраняется в D:\CursorProjects\ai_tts_translator\loopback_client\audo_files
+2026-05-16 01:15:18,293 [INFO] loopback_client: Готов к работе (комбинация <shift>+e активна даже без фокуса)
+2026-05-16 01:15:18,308 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 01:15:42,412 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 01:15:42,412 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 01:15:42,413 [INFO] audio_capture: Используется заданное устройство loopback #60: Стерео микшер (Realtek(R) Audio)
+2026-05-16 01:16:33,947 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 01:17:30,144 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio hotkey=<shift>+e sr=16000 тишина=2.0s; AUDIO: захват dev=60 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 01:17:30,144 [INFO] loopback_client: Режим теста: захваченный WAV сохраняется в D:\CursorProjects\ai_tts_translator\loopback_client\audo_files
+2026-05-16 01:17:30,153 [INFO] loopback_client: Готов к работе (комбинация <shift>+e активна даже без фокуса)
+2026-05-16 01:17:30,170 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 01:17:36,400 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 01:17:36,401 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 01:17:36,401 [INFO] audio_capture: Используется заданное устройство loopback #60: Стерео микшер (Realtek(R) Audio)
+2026-05-16 01:18:13,080 [INFO] loopback_client: Выход из меню трея
+2026-05-16 01:22:29,724 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio start=<shift>+e stop=<esc> sr=16000 тишина=2.0s; AUDIO: захват dev=60 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 01:22:29,724 [INFO] loopback_client: Режим теста: захваченный WAV сохраняется в D:\CursorProjects\ai_tts_translator\loopback_client\audo_files
+2026-05-16 01:22:29,731 [INFO] loopback_client: Готов к работе: запись=<shift>+e стоп записи=<esc> (глобально, без фокуса окна)
+2026-05-16 01:22:29,746 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 01:22:32,510 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 01:22:32,510 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 01:22:32,511 [INFO] audio_capture: Используется заданное устройство loopback #60: Стерео микшер (Realtek(R) Audio)
+2026-05-16 01:22:42,940 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 01:22:43,140 [INFO] loopback_client: Сохранена запись: D:\CursorProjects\ai_tts_translator\loopback_client\audo_files\capture_20260516_012243_139781.wav | длительность 10.20 с | размер 326444 байт (318.8 KiB)
+2026-05-16 01:22:43,141 [INFO] server_client: Отправка аудио на сервер (попытка 1/3): http://localhost:8000/process_audio
+2026-05-16 01:22:47,194 [WARNING] server_client: Ошибка сети (попытка 1/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:22:48,001 [INFO] server_client: Отправка аудио на сервер (попытка 2/3): http://localhost:8000/process_audio
+2026-05-16 01:22:52,077 [WARNING] server_client: Ошибка сети (попытка 2/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:22:52,888 [INFO] server_client: Отправка аудио на сервер (попытка 3/3): http://localhost:8000/process_audio
+2026-05-16 01:22:56,980 [WARNING] server_client: Ошибка сети (попытка 3/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:22:56,980 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:25:54,989 [INFO] loopback_client: Выход из меню трея
+2026-05-16 01:25:54,989 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 01:30:02,162 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio start=<shift>+e stop=<esc> sr=16000 тишина=2.0s; AUDIO: захват dev=60 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 01:30:02,162 [INFO] loopback_client: Режим теста: захваченный WAV сохраняется в D:\CursorProjects\ai_tts_translator\loopback_client\audo_files
+2026-05-16 01:30:02,171 [INFO] loopback_client: Готов к работе: запись=<shift>+e стоп записи=<esc> (глобально, без фокуса окна)
+2026-05-16 01:30:02,186 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 01:30:04,934 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 01:30:04,935 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 01:30:04,936 [INFO] audio_capture: Используется заданное устройство loopback #60: Стерео микшер (Realtek(R) Audio)
+2026-05-16 01:30:15,021 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 01:30:15,025 [INFO] loopback_client: Сохранена запись: D:\CursorProjects\ai_tts_translator\loopback_client\audo_files\capture_20260516_013015_024978.wav | длительность 10.06 с | размер 321964 байт (314.4 KiB)
+2026-05-16 01:30:15,026 [INFO] server_client: Отправка аудио на сервер (попытка 1/3): http://localhost:8000/process_audio
+2026-05-16 01:30:19,144 [WARNING] server_client: Ошибка сети (попытка 1/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:30:19,953 [INFO] server_client: Отправка аудио на сервер (попытка 2/3): http://localhost:8000/process_audio
+2026-05-16 01:30:24,077 [WARNING] server_client: Ошибка сети (попытка 2/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:30:24,882 [INFO] server_client: Отправка аудио на сервер (попытка 3/3): http://localhost:8000/process_audio
+2026-05-16 01:30:29,009 [WARNING] server_client: Ошибка сети (попытка 3/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:30:29,009 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:30:40,980 [INFO] loopback_client: Выход из меню трея
+2026-05-16 01:30:40,981 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 01:44:20,026 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio start=<shift>+e stop=<esc> sr=16000 тишина=2.0s; AUDIO: захват dev=69 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 01:44:20,026 [INFO] loopback_client: Режим теста: захваченный WAV сохраняется в D:\CursorProjects\ai_tts_translator\loopback_client\audo_files
+2026-05-16 01:44:20,037 [INFO] loopback_client: Готов к работе: запись=<shift>+e стоп записи=<esc> (глобально, без фокуса окна)
+2026-05-16 01:44:20,053 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 01:44:25,101 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 01:44:25,102 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 01:44:25,103 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 01:44:35,103 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 01:44:35,114 [INFO] loopback_client: Сохранена запись: D:\CursorProjects\ai_tts_translator\loopback_client\audo_files\capture_20260516_014435_113536.wav | длительность 10.00 с | размер 320044 байт (312.5 KiB)
+2026-05-16 01:44:35,115 [INFO] server_client: Отправка аудио на сервер (попытка 1/3): http://localhost:8000/process_audio
+2026-05-16 01:44:39,201 [WARNING] server_client: Ошибка сети (попытка 1/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:44:40,006 [INFO] server_client: Отправка аудио на сервер (попытка 2/3): http://localhost:8000/process_audio
+2026-05-16 01:44:44,109 [WARNING] server_client: Ошибка сети (попытка 2/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:44:44,914 [INFO] server_client: Отправка аудио на сервер (попытка 3/3): http://localhost:8000/process_audio
+2026-05-16 01:44:49,001 [WARNING] server_client: Ошибка сети (попытка 3/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 01:44:49,002 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:04:34,102 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 02:04:34,103 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 02:04:34,103 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 02:04:35,935 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 02:06:34,156 [INFO] vad_detector: Останов записи: достигнута MAX_RECORD_SECONDS=120.0 с
+2026-05-16 02:06:34,165 [INFO] loopback_client: Сохранена запись: D:\CursorProjects\ai_tts_translator\loopback_client\audo_files\capture_20260516_020634_163644.wav | длительность 120.02 с | размер 3840684 байт (3.66 MiB)
+2026-05-16 02:06:34,165 [INFO] server_client: Отправка аудио на сервер (попытка 1/3): http://localhost:8000/process_audio
+2026-05-16 02:06:38,279 [WARNING] server_client: Ошибка сети (попытка 1/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:06:39,084 [INFO] server_client: Отправка аудио на сервер (попытка 2/3): http://localhost:8000/process_audio
+2026-05-16 02:06:43,184 [WARNING] server_client: Ошибка сети (попытка 2/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:06:43,989 [INFO] server_client: Отправка аудио на сервер (попытка 3/3): http://localhost:8000/process_audio
+2026-05-16 02:06:48,096 [WARNING] server_client: Ошибка сети (попытка 3/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:06:48,097 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:06:48,102 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 02:06:48,107 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 02:06:57,648 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 02:06:57,682 [INFO] loopback_client: Сохранена запись: D:\CursorProjects\ai_tts_translator\loopback_client\audo_files\capture_20260516_020657_664999.wav | длительность 9.54 с | размер 305324 байт (298.2 KiB)
+2026-05-16 02:06:57,683 [INFO] server_client: Отправка аудио на сервер (попытка 1/3): http://localhost:8000/process_audio
+2026-05-16 02:07:01,738 [WARNING] server_client: Ошибка сети (попытка 1/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:07:02,544 [INFO] server_client: Отправка аудио на сервер (попытка 2/3): http://localhost:8000/process_audio
+2026-05-16 02:07:06,636 [WARNING] server_client: Ошибка сети (попытка 2/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:07:07,442 [INFO] server_client: Отправка аудио на сервер (попытка 3/3): http://localhost:8000/process_audio
+2026-05-16 02:07:11,550 [WARNING] server_client: Ошибка сети (попытка 3/3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:07:11,551 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 02:21:58,670 [INFO] loopback_client: Получен SIGINT (Ctrl+C) — останавливаем приложение
+2026-05-16 02:21:58,671 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 02:30:00,324 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio start=<shift>+e stop=<esc> sr=16000 тишина=2.0s; AUDIO: захват dev=69 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 02:30:00,335 [INFO] loopback_client: Готов к работе: запись=<shift>+e стоп записи=<esc> (глобально, без фокуса окна)
+2026-05-16 02:30:00,481 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 03:01:29,233 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:01:29,405 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:01:29,512 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:01:47,792 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 03:01:47,810 [INFO] server_client: Отправка аудио на сервер (попытка 1/3): http://localhost:8000/process_audio
+2026-05-16 03:03:49,881 [WARNING] server_client: Ошибка сети (попытка 1/3): HTTPConnectionPool(host='localhost', port=8000): Read timed out. (read timeout=120.0)
+2026-05-16 03:03:50,684 [INFO] server_client: Отправка аудио на сервер (попытка 2/3): http://localhost:8000/process_audio
+2026-05-16 03:04:52,768 [ERROR] server_client: HTTP 503: {"detail":{"error":"Сервер занят обработкой другого запроса.","retry_after_seconds":60.0}}
+2026-05-16 03:04:53,583 [INFO] server_client: Отправка аудио на сервер (попытка 3/3): http://localhost:8000/process_audio
+2026-05-16 03:05:55,647 [ERROR] server_client: HTTP 503: {"detail":{"error":"Сервер занят обработкой другого запроса.","retry_after_seconds":60.0}}
+2026-05-16 03:05:55,648 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTP 503: {"detail":{"error":"Сервер занят обработкой другого запроса.","retry_after_seconds":60.0}}
+2026-05-16 03:06:35,125 [INFO] loopback_client: Получен SIGINT (Ctrl+C) — останавливаем приложение
+2026-05-16 03:06:35,126 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 03:08:07,409 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio start=<shift>+e stop=<esc> sr=16000 тишина=2.0s; AUDIO: захват dev=69 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 03:08:07,418 [INFO] loopback_client: Готов к работе: запись=<shift>+e стоп записи=<esc> (глобально, без фокуса окна)
+2026-05-16 03:08:07,511 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 03:08:13,320 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:08:13,320 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:08:13,334 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:08:30,706 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 03:08:30,738 [INFO] server_client: Отправка аудио на сервер (попытка 1/3): http://localhost:8000/process_audio
+2026-05-16 03:10:32,787 [WARNING] server_client: Ошибка сети (попытка 1/3): HTTPConnectionPool(host='localhost', port=8000): Read timed out. (read timeout=120.0)
+2026-05-16 03:10:33,593 [INFO] server_client: Отправка аудио на сервер (попытка 2/3): http://localhost:8000/process_audio
+2026-05-16 03:11:04,208 [INFO] loopback_client: Получен SIGINT (Ctrl+C) — останавливаем приложение
+2026-05-16 03:11:04,208 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 03:17:33,271 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio start=<shift>+e stop=<esc> sr=16000 тишина=2.0s; сервер HTTP: таймаут=600.0s попыток=1; AUDIO: захват dev=69 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 03:17:33,280 [INFO] loopback_client: Готов к работе: запись=<shift>+e стоп записи=<esc> (глобально, без фокуса окна)
+2026-05-16 03:17:33,299 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 03:17:50,216 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:17:50,216 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:17:50,217 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:17:50,835 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:17:53,977 [INFO] vad_detector: Останов записи: пауза речи после VAD (тишина)
+2026-05-16 03:17:53,978 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:17:58,082 [WARNING] server_client: Ошибка сети (попытка 1/1): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 03:17:58,082 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 03:17:58,083 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:17:58,083 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:18:16,001 [INFO] vad_detector: Останов записи: пауза речи после VAD (тишина)
+2026-05-16 03:18:16,003 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:18:20,088 [WARNING] server_client: Ошибка сети (попытка 1/1): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 03:18:20,089 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /process_audio (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-05-16 03:19:32,715 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:19:32,715 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:19:32,717 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:19:49,946 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 03:19:49,975 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:24:15,130 [INFO] server_client: Ответ сервера: 200, размер тела 363564 байт
+2026-05-16 03:24:15,131 [INFO] loopback_client: Сохранение ответа и воспроизведение (363564 байт)
+2026-05-16 03:24:15,132 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_0tuhzoe3.wav
+2026-05-16 03:24:26,565 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_0tuhzoe3.wav
+2026-05-16 03:24:26,567 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 03:27:01,979 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:27:01,979 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:27:01,980 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:27:02,635 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:27:10,637 [INFO] vad_detector: Останов записи: пауза речи после VAD (тишина)
+2026-05-16 03:27:10,638 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:27:11,427 [INFO] loopback_client: Получен SIGINT (Ctrl+C) — останавливаем приложение
+2026-05-16 03:27:11,428 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 03:41:20,120 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio start=<shift>+e stop=<esc> sr=16000 тишина=2.0s; сервер HTTP: таймаут=600.0s попыток=1; AUDIO: захват dev=69 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 03:41:20,120 [INFO] loopback_client: Отправленный WAV будет сохраняться после POST в D:\CursorProjects\ai_tts_translator\loopback_client\audio_files (фон)
+2026-05-16 03:41:20,129 [INFO] loopback_client: Готов к работе: запись=<shift>+e стоп записи=<esc> (глобально, без фокуса окна)
+2026-05-16 03:41:20,147 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 03:41:24,802 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:41:24,803 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:41:24,803 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:41:42,437 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 03:41:42,451 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:41:49,214 [INFO] server_client: Ответ сервера: 200, размер тела 162444 байт
+2026-05-16 03:41:49,215 [INFO] loopback_client: Сохранение ответа и воспроизведение (162444 байт)
+2026-05-16 03:41:49,216 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_034149_215904.wav | 17.62 с | 563884 байт (550.7 KiB) | HTTP ok=True
+2026-05-16 03:41:49,216 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_3a_l6yz6.wav
+2026-05-16 03:41:54,345 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_3a_l6yz6.wav
+2026-05-16 03:41:54,346 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 03:43:46,612 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:43:46,612 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:43:46,613 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:44:03,837 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 03:44:03,859 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:44:09,971 [INFO] server_client: Ответ сервера: 200, размер тела 214444 байт
+2026-05-16 03:44:09,973 [INFO] loopback_client: Сохранение ответа и воспроизведение (214444 байт)
+2026-05-16 03:44:09,974 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_pltufb1c.wav
+2026-05-16 03:44:09,974 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_034409_973980.wav | 17.24 с | 551724 байт (538.8 KiB) | HTTP ok=True
+2026-05-16 03:44:16,735 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_pltufb1c.wav
+2026-05-16 03:44:16,736 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 03:54:48,072 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:54:48,073 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:54:48,074 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:54:48,975 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:54:58,298 [INFO] vad_detector: Останов записи: пауза речи после VAD (тишина)
+2026-05-16 03:54:58,300 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:55:00,539 [ERROR] server_client: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 03:55:00,540 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 03:55:00,541 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:55:00,541 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:55:00,541 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_035500_540655.wav | 10.22 с | 327084 байт (319.4 KiB) | HTTP ok=False
+2026-05-16 03:55:02,616 [INFO] vad_detector: Останов записи: пауза речи после VAD (тишина)
+2026-05-16 03:55:02,618 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:55:04,774 [ERROR] server_client: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 03:55:04,775 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 03:55:04,776 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_035504_775683.wav | 2.08 с | 66604 байт (65.0 KiB) | HTTP ok=False
+2026-05-16 03:57:30,217 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 03:57:30,217 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 03:57:30,218 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 03:57:47,332 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 03:57:47,338 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 03:57:52,905 [INFO] server_client: Ответ сервера: 200, размер тела 150844 байт
+2026-05-16 03:57:52,906 [INFO] loopback_client: Сохранение ответа и воспроизведение (150844 байт)
+2026-05-16 03:57:52,907 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_1xpz82nf.wav
+2026-05-16 03:57:52,930 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_035752_906952.wav | 17.12 с | 547884 байт (535.0 KiB) | HTTP ok=True
+2026-05-16 03:57:57,685 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_1xpz82nf.wav
+2026-05-16 03:57:57,685 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:09:44,398 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 04:09:44,398 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:09:44,399 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:10:02,035 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:10:02,039 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:10:09,304 [INFO] server_client: Ответ сервера: 200, размер тела 430044 байт
+2026-05-16 04:10:09,307 [INFO] loopback_client: Сохранение ответа и воспроизведение (430044 байт)
+2026-05-16 04:10:09,308 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_ie9fpxf1.wav
+2026-05-16 04:10:09,308 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_041009_307954.wav | 17.64 с | 564524 байт (551.3 KiB) | HTTP ok=True
+2026-05-16 04:10:22,795 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_ie9fpxf1.wav
+2026-05-16 04:10:22,795 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:14:05,003 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 04:14:05,003 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:14:05,005 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:14:21,966 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:14:21,988 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:14:28,958 [INFO] server_client: Ответ сервера: 200, размер тела 321644 байт
+2026-05-16 04:14:28,959 [INFO] loopback_client: Сохранение ответа и воспроизведение (321644 байт)
+2026-05-16 04:14:28,961 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_041428_960146.wav | 16.98 с | 543404 байт (530.7 KiB) | HTTP ok=True
+2026-05-16 04:14:28,961 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_dklga3g6.wav
+2026-05-16 04:14:39,055 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_dklga3g6.wav
+2026-05-16 04:14:39,055 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:17:47,983 [INFO] loopback_client: Событие горячих клавиш: постановка задания в очередь (FIFO)
+2026-05-16 04:17:47,984 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:17:47,985 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:17:54,480 [INFO] loopback_client: Получен SIGINT (Ctrl+C) — останавливаем приложение
+2026-05-16 04:17:54,481 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 04:27:45,785 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio запись_start=<shift>+<caps_lock>+e запись_stop=r запись_continue=e sr=16000 тишина=2.0s; сервер HTTP: таймаут=600.0s попыток=1; AUDIO: захват dev=69 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 04:27:45,785 [INFO] loopback_client: Отправленный WAV будет сохраняться после POST в D:\CursorProjects\ai_tts_translator\loopback_client\audio_files (фон)
+2026-05-16 04:27:45,796 [INFO] loopback_client: Готов к работе: старт=<shift>+<caps_lock>+e стоп=r продолжить=e (глобально, без фокуса окна)
+2026-05-16 04:27:45,920 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 04:27:53,359 [INFO] loopback_client: Постановка записи в очередь (start_combo)
+2026-05-16 04:27:53,359 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:27:53,360 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:28:10,379 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:28:10,397 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:28:17,109 [INFO] server_client: Ответ сервера: 200, размер тела 324044 байт
+2026-05-16 04:28:17,111 [INFO] loopback_client: Сохранение ответа и воспроизведение (324044 байт)
+2026-05-16 04:28:17,113 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_042817_112149.wav | 17.02 с | 544684 байт (531.9 KiB) | HTTP ok=True
+2026-05-16 04:28:17,113 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_lzfdf4iq.wav
+2026-05-16 04:28:27,326 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_lzfdf4iq.wav
+2026-05-16 04:28:27,326 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:28:29,333 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:28:29,333 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:28:29,334 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:28:46,111 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:28:46,119 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:28:51,093 [INFO] server_client: Ответ сервера: 200, размер тела 344444 байт
+2026-05-16 04:28:51,094 [INFO] loopback_client: Сохранение ответа и воспроизведение (344444 байт)
+2026-05-16 04:28:51,095 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_r0hjb2pu.wav
+2026-05-16 04:28:51,116 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_042851_095151.wav | 16.78 с | 537004 байт (524.4 KiB) | HTTP ok=True
+2026-05-16 04:29:01,946 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_r0hjb2pu.wav
+2026-05-16 04:29:01,946 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:29:03,554 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:29:03,554 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:29:03,555 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:29:20,257 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:29:20,279 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:29:25,991 [INFO] server_client: Ответ сервера: 200, размер тела 420844 байт
+2026-05-16 04:29:25,992 [INFO] loopback_client: Сохранение ответа и воспроизведение (420844 байт)
+2026-05-16 04:29:25,993 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_042925_992579.wav | 16.72 с | 535084 байт (522.5 KiB) | HTTP ok=True
+2026-05-16 04:29:25,993 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp__tbu89mq.wav
+2026-05-16 04:29:39,205 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp__tbu89mq.wav
+2026-05-16 04:29:39,205 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:29:43,339 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:29:43,339 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:29:43,340 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:30:00,344 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:30:00,359 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:30:05,710 [INFO] server_client: Ответ сервера: 200, размер тела 386044 байт
+2026-05-16 04:30:05,711 [INFO] loopback_client: Сохранение ответа и воспроизведение (386044 байт)
+2026-05-16 04:30:05,712 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043005_712058.wav | 17.02 с | 544684 байт (531.9 KiB) | HTTP ok=True
+2026-05-16 04:30:05,712 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_20mwnxzw.wav
+2026-05-16 04:30:17,866 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_20mwnxzw.wav
+2026-05-16 04:30:17,866 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:30:20,270 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:30:20,271 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:30:20,272 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:30:26,590 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:30:26,598 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:30:30,385 [INFO] server_client: Ответ сервера: 200, размер тела 134444 байт
+2026-05-16 04:30:30,386 [INFO] loopback_client: Сохранение ответа и воспроизведение (134444 байт)
+2026-05-16 04:30:30,387 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043030_387454.wav | 6.32 с | 202284 байт (197.5 KiB) | HTTP ok=True
+2026-05-16 04:30:30,387 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_o0m8t7n_.wav
+2026-05-16 04:30:34,625 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_o0m8t7n_.wav
+2026-05-16 04:30:34,625 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:30:56,738 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:30:56,739 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:30:56,740 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:31:04,584 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:31:04,599 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:31:06,780 [ERROR] server_client: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 04:31:06,781 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 04:31:06,782 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043106_782028.wav | 7.86 с | 251564 байт (245.7 KiB) | HTTP ok=False
+2026-05-16 04:31:17,549 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:31:17,549 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:31:17,550 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:31:22,736 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:31:22,749 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:31:24,930 [ERROR] server_client: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 04:31:24,931 [ERROR] loopback_client: Не удалось получить ответ сервера: HTTP 400: {"error":"Пустой текст для синтеза."}
+2026-05-16 04:31:24,932 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043124_931538.wav | 5.20 с | 166444 байт (162.5 KiB) | HTTP ok=False
+2026-05-16 04:31:42,543 [INFO] loopback_client: Получен SIGINT (Ctrl+C) — останавливаем приложение
+2026-05-16 04:31:42,544 [INFO] loopback_client: Завершение работы приложения
+2026-05-16 04:36:11,329 [INFO] loopback_client: Конфиг: сервер=http://localhost:8000/process_audio запись_start=<shift>+<caps_lock>+e запись_stop=r запись_continue=e end_session=<shift>+r sr=16000 тишина=2.0s; сервер HTTP: таймаут=600.0s попыток=1; AUDIO: захват dev=69 block_ms=20.0 ch=None только_WASAPI=True
+2026-05-16 04:36:11,329 [INFO] loopback_client: Отправленный WAV будет сохраняться после POST в D:\CursorProjects\ai_tts_translator\loopback_client\audio_files (фон)
+2026-05-16 04:36:11,353 [INFO] loopback_client: Готов к работе: старт=<shift>+<caps_lock>+e стоп=r продолжить=e конец_сессии=<shift>+r (глобально, без фокуса окна)
+2026-05-16 04:36:11,371 [INFO] loopback_client: Иконка в системном лотке создана.
+2026-05-16 04:36:37,978 [INFO] loopback_client: Постановка записи в очередь (start_combo)
+2026-05-16 04:36:37,979 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:36:37,980 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:36:43,427 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:36:43,459 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:36:48,611 [INFO] server_client: Ответ сервера: 200, размер тела 99244 байт
+2026-05-16 04:36:48,612 [INFO] loopback_client: Сохранение ответа и воспроизведение (99244 байт)
+2026-05-16 04:36:48,613 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043648_613024.wav | 5.46 с | 174764 байт (170.7 KiB) | HTTP ok=True
+2026-05-16 04:36:48,613 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_o8mtyj87.wav
+2026-05-16 04:36:51,796 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_o8mtyj87.wav
+2026-05-16 04:36:51,796 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:36:56,150 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:36:56,151 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:36:56,152 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:37:11,509 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:37:11,520 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:37:17,389 [INFO] server_client: Ответ сервера: 200, размер тела 277244 байт
+2026-05-16 04:37:17,391 [INFO] loopback_client: Сохранение ответа и воспроизведение (277244 байт)
+2026-05-16 04:37:17,391 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp__ih5c281.wav
+2026-05-16 04:37:17,413 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043717_391022.wav | 15.36 с | 491564 байт (480.0 KiB) | HTTP ok=True
+2026-05-16 04:37:26,086 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp__ih5c281.wav
+2026-05-16 04:37:26,086 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:37:28,193 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:37:28,194 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:37:28,194 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:37:47,324 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:37:47,340 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:37:52,773 [INFO] server_client: Ответ сервера: 200, размер тела 350044 байт
+2026-05-16 04:37:52,775 [INFO] loopback_client: Сохранение ответа и воспроизведение (350044 байт)
+2026-05-16 04:37:52,776 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043752_775524.wav | 19.14 с | 612524 байт (598.2 KiB) | HTTP ok=True
+2026-05-16 04:37:52,776 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_9ythsuob.wav
+2026-05-16 04:38:03,735 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_9ythsuob.wav
+2026-05-16 04:38:03,736 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:38:05,102 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:38:05,103 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:38:05,105 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:38:24,759 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:38:24,769 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:38:30,314 [INFO] server_client: Ответ сервера: 200, размер тела 384844 байт
+2026-05-16 04:38:30,315 [INFO] loopback_client: Сохранение ответа и воспроизведение (384844 байт)
+2026-05-16 04:38:30,316 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_s75krzkn.wav
+2026-05-16 04:38:30,339 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043830_316023.wav | 19.66 с | 629164 байт (614.4 KiB) | HTTP ok=True
+2026-05-16 04:38:42,397 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_s75krzkn.wav
+2026-05-16 04:38:42,397 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:38:45,343 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:38:45,344 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:38:45,345 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:39:04,177 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:39:04,189 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:39:09,670 [INFO] server_client: Ответ сервера: 200, размер тела 312044 байт
+2026-05-16 04:39:09,672 [INFO] loopback_client: Сохранение ответа и воспроизведение (312044 байт)
+2026-05-16 04:39:09,673 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_qtthprrk.wav
+2026-05-16 04:39:09,673 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043909_672022.wav | 18.84 с | 602924 байт (588.8 KiB) | HTTP ok=True
+2026-05-16 04:39:19,516 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_qtthprrk.wav
+2026-05-16 04:39:19,516 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:39:21,400 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:39:21,401 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:39:21,402 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:39:39,729 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:39:39,750 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:39:45,361 [INFO] server_client: Ответ сервера: 200, размер тела 278844 байт
+2026-05-16 04:39:45,362 [INFO] loopback_client: Сохранение ответа и воспроизведение (278844 байт)
+2026-05-16 04:39:45,363 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_lryfyrhm.wav
+2026-05-16 04:39:45,363 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_043945_362524.wav | 18.34 с | 586924 байт (573.2 KiB) | HTTP ok=True
+2026-05-16 04:39:54,145 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_lryfyrhm.wav
+2026-05-16 04:39:54,145 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:39:55,977 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:39:55,977 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:39:55,978 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:40:12,428 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:40:12,440 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:40:17,618 [INFO] server_client: Ответ сервера: 200, размер тела 312844 байт
+2026-05-16 04:40:17,619 [INFO] loopback_client: Сохранение ответа и воспроизведение (312844 байт)
+2026-05-16 04:40:17,620 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_044017_619609.wav | 16.46 с | 526764 байт (514.4 KiB) | HTTP ok=True
+2026-05-16 04:40:17,620 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_gydkko11.wav
+2026-05-16 04:40:27,445 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_gydkko11.wav
+2026-05-16 04:40:27,446 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:40:28,937 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:40:28,937 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:40:28,938 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:40:47,837 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:40:47,840 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:40:52,806 [INFO] server_client: Ответ сервера: 200, размер тела 274044 байт
+2026-05-16 04:40:52,807 [INFO] loopback_client: Сохранение ответа и воспроизведение (274044 байт)
+2026-05-16 04:40:52,808 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_7_ss08aw.wav
+2026-05-16 04:40:52,808 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_044052_807621.wav | 18.90 с | 604844 байт (590.7 KiB) | HTTP ok=True
+2026-05-16 04:41:01,386 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_7_ss08aw.wav
+2026-05-16 04:41:01,386 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:41:02,633 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:41:02,633 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:41:02,634 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:41:21,364 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:41:21,380 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:41:26,905 [INFO] server_client: Ответ сервера: 200, размер тела 374044 байт
+2026-05-16 04:41:26,906 [INFO] loopback_client: Сохранение ответа и воспроизведение (374044 байт)
+2026-05-16 04:41:26,907 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_044126_906630.wav | 18.74 с | 599724 байт (585.7 KiB) | HTTP ok=True
+2026-05-16 04:41:26,907 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_x6mevqyv.wav
+2026-05-16 04:41:38,605 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_x6mevqyv.wav
+2026-05-16 04:41:38,605 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:41:42,096 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:41:42,096 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:41:42,097 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:41:56,678 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:41:56,698 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:42:01,431 [INFO] server_client: Ответ сервера: 200, размер тела 294044 байт
+2026-05-16 04:42:01,432 [INFO] loopback_client: Сохранение ответа и воспроизведение (294044 байт)
+2026-05-16 04:42:01,433 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_044201_433467.wav | 14.60 с | 467244 байт (456.3 KiB) | HTTP ok=True
+2026-05-16 04:42:01,433 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_s5mincjz.wav
+2026-05-16 04:42:10,675 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_s5mincjz.wav
+2026-05-16 04:42:10,676 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:42:12,087 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:42:12,087 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:42:12,089 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:42:30,616 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:42:30,628 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:42:35,697 [INFO] server_client: Ответ сервера: 200, размер тела 328044 байт
+2026-05-16 04:42:35,699 [INFO] loopback_client: Сохранение ответа и воспроизведение (328044 байт)
+2026-05-16 04:42:35,700 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_x_e5mvon.wav
+2026-05-16 04:42:35,700 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_044235_699666.wav | 18.54 с | 593324 байт (579.4 KiB) | HTTP ok=True
+2026-05-16 04:42:46,035 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_x_e5mvon.wav
+2026-05-16 04:42:46,035 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:42:49,213 [INFO] loopback_client: Сессия записи диалога снята: continue/stop не расширяют очередь до следующего start_combo
+2026-05-16 04:53:27,752 [INFO] loopback_client: Постановка записи в очередь (start_combo)
+2026-05-16 04:53:27,753 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:53:27,754 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:53:36,548 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:53:36,558 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:53:41,812 [INFO] server_client: Ответ сервера: 200, размер тела 178044 байт
+2026-05-16 04:53:41,813 [INFO] loopback_client: Сохранение ответа и воспроизведение (178044 байт)
+2026-05-16 04:53:41,814 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_045341_814302.wav | 8.80 с | 281644 байт (275.0 KiB) | HTTP ok=True
+2026-05-16 04:53:41,814 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_sffrk71o.wav
+2026-05-16 04:53:47,405 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_sffrk71o.wav
+2026-05-16 04:53:47,405 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:53:51,356 [INFO] loopback_client: Сессия записи диалога снята: continue/stop не расширяют очередь до следующего start_combo
+2026-05-16 04:54:01,816 [INFO] loopback_client: Постановка записи в очередь (start_combo)
+2026-05-16 04:54:01,817 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:54:01,818 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:54:09,468 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:54:09,479 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:54:14,128 [INFO] server_client: Ответ сервера: 200, размер тела 127244 байт
+2026-05-16 04:54:14,130 [INFO] loopback_client: Сохранение ответа и воспроизведение (127244 байт)
+2026-05-16 04:54:14,130 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_045414_130070.wav | 7.66 с | 245164 байт (239.4 KiB) | HTTP ok=True
+2026-05-16 04:54:14,131 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_w_vqtrpz.wav
+2026-05-16 04:54:18,115 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_w_vqtrpz.wav
+2026-05-16 04:54:18,115 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:54:19,007 [INFO] loopback_client: Постановка записи в очередь (continue_key)
+2026-05-16 04:54:19,008 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:54:19,009 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:54:30,443 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:54:30,448 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:54:34,802 [INFO] server_client: Ответ сервера: 200, размер тела 303244 байт
+2026-05-16 04:54:34,803 [INFO] loopback_client: Сохранение ответа и воспроизведение (303244 байт)
+2026-05-16 04:54:34,804 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_6awxrjsz.wav
+2026-05-16 04:54:34,824 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_045434_803587.wav | 11.44 с | 366124 байт (357.5 KiB) | HTTP ok=True
+2026-05-16 04:54:44,375 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_6awxrjsz.wav
+2026-05-16 04:54:44,375 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 04:54:47,280 [INFO] loopback_client: Сессия записи диалога снята: continue/stop не расширяют очередь до следующего start_combo
+2026-05-16 04:54:53,416 [INFO] loopback_client: Постановка записи в очередь (start_combo)
+2026-05-16 04:54:53,417 [INFO] loopback_client: Старт записи (очередное задание)
+2026-05-16 04:54:53,418 [INFO] audio_capture: Используется заданное устройство loopback #69: Voicemeeter Out B1 (VB-Audio Voicemeeter VAIO)
+2026-05-16 04:55:12,890 [INFO] loopback_client: Остановка записи по горячей клавише (ручной стоп)
+2026-05-16 04:55:12,890 [INFO] loopback_client: Сессия записи диалога снята: continue/stop не расширяют очередь до следующего start_combo
+2026-05-16 04:55:12,898 [INFO] server_client: Отправка аудио на сервер (попытка 1/1): http://localhost:8000/process_audio
+2026-05-16 04:55:18,410 [INFO] server_client: Ответ сервера: 200, размер тела 380844 байт
+2026-05-16 04:55:18,411 [INFO] loopback_client: Сохранение ответа и воспроизведение (380844 байт)
+2026-05-16 04:55:18,412 [INFO] audio_player: Воспроизведение: C:\Users\user\AppData\Local\Temp\resp_6ka6ax0k.wav
+2026-05-16 04:55:18,412 [INFO] loopback_client: Сохранён отправленный WAV: D:\CursorProjects\ai_tts_translator\loopback_client\audio_files\sent_20260516_045518_411617.wav | 19.48 с | 623404 байт (608.8 KiB) | HTTP ok=True
+2026-05-16 04:55:30,355 [INFO] audio_player: Временный файл удалён: C:\Users\user\AppData\Local\Temp\resp_6ka6ax0k.wav
+2026-05-16 04:55:30,355 [INFO] loopback_client: Воспроизведение завершено
+2026-05-16 05:01:10,006 [INFO] loopback_client: Получен SIGINT (Ctrl+C) — останавливаем приложение
+2026-05-16 05:01:10,006 [INFO] loopback_client: Завершение работы приложения

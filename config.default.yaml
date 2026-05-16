@@ -1,0 +1,37 @@
+# Шаблон по умолчанию: скопируйте в config.yaml и поправте под свой ПК:
+#   copy config.default.yaml config.yaml   (CMD)
+#
+# Приоритет индекса захвата: LOOPBACK_DEVICE / AUDIO_CAPTURE_DEVICE (env) → LOOPBACK_DEVICE
+# в этом файле → AUDIO.capture_device. Дополнительно: AUDIO_BLOCK_READ_MS и др.
+# Индекс девайса: python scripts/list_audio_devices.py
+
+SERVER_URL: "http://localhost:8000/process_audio"
+SERVER_PROCESSING_TIMEOUT_SEC: 600
+SERVER_UPLOAD_MAX_ATTEMPTS: 3
+
+# Старт / стоп / следующий реплика в диалоге (без секции RECORDING — см. HOTKEY ниже).
+RECORDING:
+  start_combo: "shift+capslock+e"
+  stop_key: "r"
+  continue_key: "e"
+  end_session_combo: "shift+r"
+
+# Устаревший режим: только если в YAML нет ключа RECORDING (ниже не используется при наличии RECORDING).
+HOTKEY: "shift+e"
+STOP_RECORDING_HOTKEY: "escape"
+
+SILENCE_DURATION_SEC: 2.0
+SAMPLE_RATE: 16000
+VAD_AGGRESSIVENESS: 2
+MAX_RECORD_SECONDS: 120
+
+LOOPBACK_DEVICE: null
+
+AUDIO:
+  capture_device: null
+  block_read_ms: 20.0
+  input_channels: null
+  prefer_wasapi_only: true
+
+LOG_FILE: "loopback_client.log"
+LOG_CONSOLE: true

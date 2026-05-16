@@ -1,0 +1,12 @@
+# Python 3.10+ (Windows). Для воспроизведения используется pygame —
+# у playsound через pip часто ломается сборка setuptools/inspect на новых версиях Python.
+sounddevice>=0.4.6
+numpy>=1.23
+webrtcvad>=2.0.10
+pynput>=1.7.6
+requests>=2.28.0
+pygame>=2.2.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+pystray>=0.19.4
+Pillow>=9.0.0
